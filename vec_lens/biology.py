@@ -55,14 +55,16 @@ def check_biology_sanity(
                 i = gene_idx[g]
                 p_delta = float(mu_pred[i] - mu_ref[i])
                 t_delta = float(mu_tgt[i] - mu_ref[i])
-                ok = (p_delta > 0) if expected_dir == "up" else (p_delta < 0)
+                pred_ok = (p_delta > 0) if expected_dir == "up" else (p_delta < 0)
+                tgt_ok = (t_delta > 0) if expected_dir == "up" else (t_delta < 0)
                 marker_checks.append(
                     {
                         "gene": g,
                         "expected": expected_dir,
                         "pred_delta": round(p_delta, 5),
                         "target_delta": round(t_delta, 5),
-                        "ok": bool(ok),
+                        "target_matches_expected": bool(tgt_ok),
+                        "ok": bool(pred_ok and tgt_ok),
                     }
                 )
 

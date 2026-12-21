@@ -34,7 +34,13 @@ vec-lens explain \
   --n-boot 50 \
   --with-veckit \
   --veckit-dir ../veckit \
+  --ai-synthesize \
+  --ai-evidence-dir agent_evidence/ \
   --out-dir lens_out/
 ```
+
+T2/T3 空间质心与离散度归因从 `obsm['spatial_3D']` 读取 3D 坐标。
+
+启用 `--ai-synthesize`（配合 `vec-toolkit` 与 StepFun `StepThesis` / `STEP5_API_KEY`，或 `--ai-offline` 确定性模式）可自动生成经 RFC-6901 JSON 指针与离线发育知识库双重核验的中英双语归因报告及 VEC Agent Track 合规证据包。
 
 详见中文操作指南：[docs/LENS_ZH.md](docs/LENS_ZH.md)。

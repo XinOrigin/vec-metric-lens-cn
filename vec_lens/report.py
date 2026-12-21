@@ -22,7 +22,7 @@ def render_html_report(payload: dict[str, Any]) -> str:
     if boot.get("small_sample_warning"):
         warnings.append("样本细胞数 < 500：小样本下指标波动较大，请注意 95% 置信区间宽度。")
     if not boot.get("beats_no_change_floor_significantly", False):
-        warnings.append("Δ vs floor not significant（95% CI 与无变化基线存在重叠）。")
+        warnings.append("Δ vs floor not significant（配对 Δ 95% CI 下界 <= 0，未显著优于无变化基线）。")
     warnings.append("注意：离线本地诊断分数不代表隐藏测试集最终成绩（仅使用用户本地传入文件）。")
 
     warn_html = "".join(f"<li>{html.escape(w)}</li>" for w in warnings)
