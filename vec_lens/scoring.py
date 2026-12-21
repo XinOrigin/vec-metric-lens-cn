@@ -132,7 +132,7 @@ def run_veckit_score(
     except ModuleNotFoundError as exc:
         raise ModuleNotFoundError(
             'veckit is not installed. Install via '
-            '`pip install git+https://github.com/aristoteleo/vec_baselines.git` '
+            '`pip install git+https://github.com/aristoteleo/veckit.git` '
             'or pass --veckit-dir PATH.'
         ) from exc
 

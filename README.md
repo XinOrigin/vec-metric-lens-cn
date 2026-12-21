@@ -13,7 +13,7 @@
 ```bash
 pip install -e .
 # 若需同步输出 veckit 官方面板分数：
-pip install git+https://github.com/aristoteleo/vec_baselines.git
+pip install git+https://github.com/aristoteleo/veckit.git
 ```
 
 国内镜像加速：

@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-veckit = ["veckit @ git+https://github.com/aristoteleo/vec_baselines.git"]
+veckit = ["veckit @ git+https://github.com/aristoteleo/veckit.git"]
 dev = ["pytest>=7.4"]
 
 [project.scripts]

@@ -6,7 +6,7 @@
 
 ```bash
 pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -e .
-pip install git+https://github.com/aristoteleo/vec_baselines.git
+pip install git+https://github.com/aristoteleo/veckit.git
 ```
 
 ## 1. 输出内容说明
